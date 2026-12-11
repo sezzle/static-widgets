@@ -10,6 +10,7 @@ include:
 image: "${CI_DEPENDENCY_PROXY_GROUP_IMAGE_PREFIX}/node:24"
 
 variables:
+  OP_VAULT_CHECK_ENABLED: "true"
   JIRA_PROJECT_NAME: "MERCHANT"
   # Staging too, from every production pipeline (DEVEX-1268): checkout-sdk-web
   # is moving its staging Caddy onto the staging bucket, and the button and
